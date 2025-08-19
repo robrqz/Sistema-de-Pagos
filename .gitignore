@@ -1,0 +1,52 @@
+## Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+## Archivos de compilación
+bin/
+obj/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+
+## Paquetes NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.psmdcp
+
+## Archivos de publicación
+publish/
+*.pubxml
+*.publishproj
+
+## Archivos de configuración
+*.config
+*.dbmdl
+*.pdb
+
+## Archivos de entorno
+*.env
+*.vscode/
+*.idea/
+
+## Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Archivos de test y cobertura
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## Archivos de logs
+*.log
+
+## Archivos temporales
+*.tmp
+*.bak
